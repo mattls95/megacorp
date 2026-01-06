@@ -1,1 +1,3 @@
 partner list
+boots.dev
+TheStartup
